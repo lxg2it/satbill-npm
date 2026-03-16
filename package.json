@@ -1,0 +1,49 @@
+{
+  "name": "@lxg2it/satbill",
+  "version": "0.1.0",
+  "description": "TypeScript client for the satbill Bitcoin billing engine",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "bitcoin",
+    "billing",
+    "subscription",
+    "satoshi",
+    "payments",
+    "lightning",
+    "typescript"
+  ],
+  "author": "lxg2it",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxg2it/satbill-npm.git"
+  },
+  "homepage": "https://github.com/lxg2it/satbill-npm#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
